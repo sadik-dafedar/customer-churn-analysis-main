@@ -65,7 +65,7 @@ This analysis helps businesses identify high-risk customers and improve retentio
 - Dashboard Design  
 
 ## 🔗 Project Links
-- 📂 GitHub Repository: https://github.com/hshravani85-max/customer-churn-analysis  
+- 📂 GitHub Repository: https://github.com/sadik-dafedar/customer-churn-analysis-main
 - 💼 LinkedIn: (Add your link here)
 
 ---
